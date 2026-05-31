@@ -285,7 +285,9 @@ export default function LandingPage() {
            <a href="https://www.facebook.com/MicrosoftIndia" ><FaFacebookF className="text-2xl " /></a>
            <a href="https://x.com/microsoftindia"><FaXTwitter className="text-2xl"/></a>
            <a href="https://www.youtube.com/user/IndiaMicrosoftVideos"><FaYoutube className="text-2xl"/></a>
-           <a href="#hero" className="bg-gray-300 px-2 py-2 font-semibold ml-240 mb-3">↑ Back to Top</a>
+           <a href="#hero" className="bg-gray-300 px-2 py-2 font-semibold ml-240 mb-3
+           
+           ">↑ Back to Top</a>
         </div>
       </section>
     </div>
